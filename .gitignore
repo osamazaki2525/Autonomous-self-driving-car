@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model weights and datasets (too large for git)
+models/*
+!models/README.md
+data/*
+!data/README.md
+
+# Firmware build output
+firmware/stm32/build/
+Debug/
+Release/
+
+.vscode/
+.idea/

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "selfdrive"
+version = "1.0.0"
+description = "Host-side perception and control for an STM32 + ESP32-CAM self-driving car prototype"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "opencv-python"]
+
+[project.optional-dependencies]
+lane = ["tensorflow"]
+vision = ["ultralytics", "torch", "torchvision", "matplotlib"]
+# mediapipe's legacy "solutions" API is missing from newer releases
+gesture = ["mediapipe<=0.10.21"]
+voice = ["vosk", "pyaudio"]
+train = ["tensorflow", "pandas", "scikit-learn", "matplotlib"]
+dev = ["pytest", "ruff", "pandas"]
+
+[project.scripts]
+selfdrive-lane = "selfdrive.apps.lane_centering:main"
+selfdrive-depth-stop = "selfdrive.apps.depth_stop:main"
+selfdrive-sign-distance = "selfdrive.apps.sign_distance:main"
+selfdrive-gesture = "selfdrive.apps.gesture_control:main"
+selfdrive-voice = "selfdrive.apps.voice_control:main"
+selfdrive-teleop = "selfdrive.apps.teleop:main"
+selfdrive-train = "selfdrive.training.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+exclude = ["firmware"]
