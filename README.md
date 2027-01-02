@@ -15,7 +15,7 @@ a GPU laptop runs the AI models, and an STM32 controls the vehicle.
 A CNN watches the road and predicts the steering angle directly, learned from my manual driving.
 No lane-line detection and no LiDAR.
 
-![Lane centering: camera view with predicted angle, and the car on the track](docs/media/lane-centering.gif)
+![Lane centering: camera view with predicted angle, and the car on the track](docs/lane-centering.gif)
 
 *Left: the car's camera with the predicted steering angle. Right: the car on the track.*
 [Watch the full video](https://www.youtube.com/watch?v=XoIUX9xYDOE).
