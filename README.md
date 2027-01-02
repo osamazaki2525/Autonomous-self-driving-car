@@ -45,7 +45,6 @@ flowchart LR
 The control loop runs at about 12 FPS with GPU acceleration.
 [How each feature works →](docs/features.md)
 
-![The prototype car](https://osamanader55.pythonanywhere.com/static/images/car.jpg)
 
 ## Architecture
 
