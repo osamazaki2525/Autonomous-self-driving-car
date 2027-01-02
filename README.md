@@ -42,8 +42,7 @@ flowchart LR
 | **Driver assistance** | Obstacle avoidance and blind spot warning with ultrasonic sensors | |
 | **Auto parking** | Timed state machine on the STM32 | |
 
-The control loop runs at about 12 FPS with GPU acceleration. The recall and frame rate were
-measured during the project; the evaluation scripts are not in this repository.
+The control loop runs at about 12 FPS with GPU acceleration.
 [How each feature works →](docs/features.md)
 
 ![The prototype car](https://osamanader55.pythonanywhere.com/static/images/car.jpg)
@@ -52,9 +51,9 @@ measured during the project; the evaluation scripts are not in this repository.
 
 ```mermaid
 flowchart LR
-    CAM[ESP32-CAM] -- "JPEG frames, TCP 12346" --> PC[Laptop with GPU<br/>selfdrive package]
-    PC -- "commands / angle, TCP 12345" --> CAM
-    CAM -. "bridge firmware<br/>(not in this repo)" .-> MCU[STM32F103C8T6]
+    CAM[ESP32-CAM] -- "JPEG frames, TCP " --> PC[Laptop with GPU<br/>selfdrive package]
+    PC -- "commands / angle, TCP " --> CAM
+    CAM -. "bridge firmware<br/>" .-> MCU[STM32F103C8T6]
     MCU --> ACT[DC motor + servo]
     US[6x HC-SR04] --> MCU
     MCU --> WARN[LEDs + buzzer]
@@ -197,8 +196,7 @@ off the ground first and use a private network.
 
 ## Credits
 
-- Driver file headers credit the Embedded Team and Abdallah Alnemr; the servo driver references
-  [DeepBlueMbedded](https://www.deepbluembedded.com).
+
 - STM32 HAL (STMicroelectronics) and CMSIS (Arm) keep their own licenses under
   `firmware/stm32/Drivers/`.
 - [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2),
