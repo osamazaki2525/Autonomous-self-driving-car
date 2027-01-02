@@ -36,7 +36,7 @@ flowchart LR
 | Feature | What it does | Demo |
 |---|---|---|
 | **Lane centering** | Predicts the steering angle from the camera | [Video](https://www.youtube.com/watch?v=XoIUX9xYDOE) |
-| **Traffic lights and signs** | YOLOv12n, 98% recall | |
+| **Traffic lights and signs** | Detects objects on thr road | |
 | **Depth-based stopping** | Stops for nearby cars, red lights and stop signs | [Video](https://www.youtube.com/watch?v=JUzRpT87SU0) |
 | **Gesture and voice control** | Hand signs, Arabic and English commands | [Video](https://www.youtube.com/watch?v=NK6LTzw5TGE) |
 | **Driver assistance** | Obstacle avoidance and blind spot warning with ultrasonic sensors | |
