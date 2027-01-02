@@ -22,7 +22,7 @@ No lane-line detection and no LiDAR.
 
 ```mermaid
 flowchart LR
-    A[Camera frame] --> B[Crop road] --> C[YUV 200x66] --> D[CNN] --> E[Steering angle]
+    A[Camera frame] --> B[preprocessing] --> C[CNN] --> D[Steering angle] --> E[send control]
 ```
 
 | Data | Model | Training |
